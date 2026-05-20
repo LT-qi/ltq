@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>李天琪 - 智能医学研发助理</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: #f5f7fa;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+            color: #2c3e50;
+        }
+        .resume {
+            max-width: 860px;
+            width: 100%;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .sidebar {
+            background: #1a2639;
+            color: #e9f1f7;
+            padding: 36px 28px;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+        .sidebar h2 {
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #3e92cc;
+            padding-bottom: 6px;
+            color: white;
+        }
+        .name {
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            line-height: 1.2;
+        }
+        .job-title {
+            font-size: 16px;
+            font-weight: 400;
+            color: #8bb8de;
+            margin-top: 6px;
+            letter-spacing: 1px;
+        }
+        .contact p, .skills-list li, .skill-tags span {
+            font-size: 14px;
+            line-height: 1.8;
+            word-break: break-all;
+        }
+        .contact a {
+            color: #aad4f0;
+            text-decoration: none;
+        }
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+        .skills-list li {
+            margin-bottom: 10px;
+        }
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 8px;
+        }
+        .skill-tags span {
+            background: rgba(255,255,255,0.12);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+        .main {
+            padding: 36px 32px;
+            background: white;
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+        }
+        .section h3 {
+            font-size: 18px;
+            color: #1a2639;
+            border-bottom: 2px solid #3e92cc;
+            padding-bottom: 6px;
+            margin-bottom: 14px;
+            letter-spacing: 1px;
+        }
+        .summary p {
+            font-size: 15px;
+            line-height: 1.7;
+            color: #34495e;
+        }
+        .education-item, .project-item {
+            margin-bottom: 18px;
+        }
+        .edu-header, .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 8px;
+        }
+        .edu-title, .project-title {
+            font-weight: 700;
+            font-size: 17px;
+            color: #1a2639;
+        }
+        .edu-meta, .project-meta {
+            font-size: 14px;
+            color: #7f8c8d;
+        }
+        .project-desc ul, .course-list {
+            padding-left: 20px;
+            font-size: 14px;
+            line-height: 1.7;
+            color: #2c3e50;
+        }
+        .project-desc li {
+            margin-bottom: 6px;
+        }
+        .tech-stack {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #2c3e50;
+        }
+        .tech-stack strong {
+            color: #1a2639;
+        }
+        .website {
+            margin-top: 4px;
+            font-size: 14px;
+        }
+        @media (max-width: 700px) {
+            .resume {
+                grid-template-columns: 1fr;
+            }
+            .sidebar {
+                text-align: center;
+            }
+        }
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .resume {
+                box-shadow: none;
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume">
+        <!-- 左侧边栏：个人信息与技能 -->
+        <div class="sidebar">
+            <div>
+                <div class="name">李天琪</div>
+                <div class="job-title">智能医学研发助理</div>
+            </div>
+            <div class="contact">
+                <h2>联系方式</h2>
+                <p>📞 157-9310-1996</p>
+                <p>✉️ 3408886186@qq.com</p>
+                <p>📍 江苏徐州</p>
+                <!-- 如果你有GitHub或个人网站，可以在这里添加链接 -->
+                <!-- <p>🔗 <a href="#">GitHub</a></p> -->
+            </div>
+            <div class="skills">
+                <h2>专业技能</h2>
+                <ul class="skills-list">
+                    <li><strong>编程语言</strong><br>熟悉 Python（数据处理与建模），了解 MATLAB</li>
+                    <li><strong>机器学习</strong><br>熟悉 scikit-learn，掌握分类、回归及模型评估</li>
+                    <li><strong>生物信息学</strong><br>了解序列比对工具、PDB 数据库</li>
+                    <li><strong>数据分析</strong><br>熟练使用 Pandas、NumPy、Matplotlib、Seaborn</li>
+                    <li><strong>其他</strong><br>Linux 基本操作</li>
+                </ul>
+                <div style="margin-top:15px;">
+                    <p style="font-size:14px; margin-bottom:6px;"><strong>语言能力</strong></p>
+                    <div class="skill-tags">
+                        <span>英语 CET-4</span>
+                        <span>专业文献阅读</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 右侧主要内容 -->
+        <div class="main">
+            <div class="section summary">
+                <h3>个人总结</h3>
+                <p>
+                    徐州医科大学智能医学工程专业本科在读（2027年毕业），主攻生物信息学与机器学习方向。具备从数据获取、特征工程到模型构建的完整项目实践能力，独立完成抗菌肽预测模型并取得良好预测性能。熟练使用 Python 及 scikit-learn，能够快速阅读生物医学领域英文文献。对 AI 制药与智能医学研发有浓厚兴趣，希望进入相关团队深入实践，贡献技术能力。
+                </p>
+            </div>
+
+            <div class="section">
+                <h3>教育背景</h3>
+                <div class="education-item">
+                    <div class="edu-header">
+                        <span class="edu-title">徐州医科大学</span>
+                        <span class="edu-meta">2023.09 - 2027.06</span>
+                    </div>
+                    <div style="font-size:15px; color:#2c3e50; margin-bottom:5px;">智能医学工程 ｜ 工学学士</div>
+                    <div class="course-list" style="list-style: none; padding-left: 0; display: flex; flex-wrap: wrap; gap: 15px; font-size:14px; color:#555;">
+                        <span>📘 医学图像处理</span>
+                        <span>📘 数据结构</span>
+                        <span>📘 自然语言处理</span>
+                        <span>📘 Python 程序设计</span>
+                    </div>
+                    <div style="margin-top:8px; font-size:14px; color:#2c3e50;">英语水平：CET-4，具备专业英文文献阅读能力</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>项目经历</h3>
+                <div class="project-item">
+                    <div class="project-header">
+                        <span class="project-title">基于机器学习的抗菌肽序列预测模型构建</span>
+                        <span class="project-meta">2025.09 - 2025.12</span>
+                    </div>
+                    <div class="project-desc">
+                        <ul>
+                            <li>利用公开抗菌肽数据库，爬取并清洗 3000+ 条肽序列及其活性标签，构建正负样本集</li>
+                            <li>提取氨基酸组成、二肽频率及理化性质等多维特征，构建融合特征向量</li>
+                            <li>分别使用 Random Forest 与 SVM 构建分类模型，通过 5 折交叉验证进行参数优化与性能评估</li>
+                            <li>模型最终 AUC 达 0.92，准确率 85%+，能够有效区分抗菌肽与非抗菌肽</li>
+                        </ul>
+                    </div>
+                    <div class="tech-stack">
+                        <strong>技术栈：</strong>Python、Scikit-learn、Pandas、NumPy、Matplotlib
+                    </div>
+                    <!-- 如果你的项目代码已上传GitHub，可以把下面这行的注释去掉，并填入你的仓库链接 -->
+                    <!-- <div class="website">🔗 项目链接：<a href="https://github.com/你的用户名/项目名" target="_blank">GitHub 仓库</a></div> -->
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
